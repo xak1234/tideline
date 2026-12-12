@@ -1,0 +1,5 @@
+{
+    "name": "OffsetLab.Course",
+    "rootNamespace": "OffsetLab.Tide",
+    "references": ["OffsetLab.Runtime", "OffsetLab.Bench", "Unity.InputSystem"]
+}

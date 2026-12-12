@@ -1,0 +1,5 @@
+{
+    "name": "OffsetLab.Bench",
+    "rootNamespace": "OffsetLab",
+    "references": ["OffsetLab.Runtime", "Unity.InputSystem"]
+}

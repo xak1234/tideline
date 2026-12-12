@@ -1,0 +1,7 @@
+{
+    "name": "OffsetLab.Tests",
+    "rootNamespace": "OffsetLab.Tests",
+    "references": ["OffsetLab.Runtime", "OffsetLab.Bench"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

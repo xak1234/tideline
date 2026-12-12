@@ -1,0 +1,6 @@
+{
+    "name": "OffsetLab.Course.Editor",
+    "rootNamespace": "OffsetLab.Tide.EditorTools",
+    "includePlatforms": ["Editor"],
+    "references": ["OffsetLab.Runtime", "OffsetLab.Bench", "OffsetLab.Course","Unity.RenderPipelines.Core.Runtime","Unity.RenderPipelines.Universal.Runtime"]
+}

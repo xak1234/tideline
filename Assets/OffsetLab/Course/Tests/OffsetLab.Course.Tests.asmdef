@@ -1,0 +1,6 @@
+{
+    "name": "OffsetLab.Course.Tests",
+    "references": ["OffsetLab.Runtime","OffsetLab.Course","OffsetLab.Bench","Unity.InputSystem","Unity.InputSystem.TestFramework"],
+    "optionalUnityReferences": ["TestAssemblies"],
+    "autoReferenced": false
+}

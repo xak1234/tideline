@@ -1,0 +1,6 @@
+{
+    "name": "OffsetLab.Editor",
+    "rootNamespace": "OffsetLab.EditorTools",
+    "references": ["OffsetLab.Runtime", "OffsetLab.Bench"],
+    "includePlatforms": ["Editor"]
+}
